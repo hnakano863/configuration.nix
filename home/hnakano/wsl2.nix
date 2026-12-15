@@ -42,7 +42,6 @@ in {
     BROWSER = "chrome-wsl";
     AWS_VAULT_BACKEND = "pass";
     PIP_INDEX_URL = "https://pypi.flatt.tech/simple/";
-    NODE_EXTRA_CA_CERTS = "${config.home.homeDirectory}/.certs/certificate_andpad.pem";
   };
 
   # https://nixos.wiki/wiki/Fish#Setting_fish_as_your_shell
