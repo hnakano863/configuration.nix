@@ -1,7 +1,7 @@
 {
   "name": "lookml-parser-wrapper",
-  "version": "9.3.1",
+  "version": "10.0.0",
   "dependencies": {
-    "lookml-parser": "9.3.1"
+    "lookml-parser": "10.0.0"
   }
 }

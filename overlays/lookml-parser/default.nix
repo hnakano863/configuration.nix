@@ -6,11 +6,11 @@
 
 buildNpmPackage rec {
   pname = "lookml-parser";
-  version = "9.3.1";
+  version = "10.0.0";
 
   src = ./.;
 
-  npmDepsHash = "sha256-jp0srG0DfcXZ/U5Og3IWCV6Pw8QfMwJ7bQE+V+gDe4c=";
+  npmDepsHash = "sha256-nKU90s8Ks7thwklP6esI/zXuyTCzQjww3tHiRBsLziM=";
 
   dontNpmBuild = true;
 
