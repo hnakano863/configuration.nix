@@ -6,11 +6,11 @@
 
 buildNpmPackage rec {
   pname = "dataform-cli";
-  version = "3.2.1";
+  version = "3.3.0";
 
   src = ./.;
 
-  npmDepsHash = "sha256-SNdY5XbJQEaX40/1KDGEiTLE3jOxvlLXZhdJTPZiVFs=";
+  npmDepsHash = "sha256-RPsrEX8COxnGZXRkuykZdFQPSITStJx5rIBLJAECGuA=";
 
   dontNpmBuild = true;
 
